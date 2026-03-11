@@ -6,7 +6,7 @@ plugins {
 
 group = 'org.nooshet'
 version = '0.0.1-SNAPSHOT'
-description = 'Order service for nooshet application'
+description = 'Video service for nooshet application'
 
 java {
 	toolchain {
